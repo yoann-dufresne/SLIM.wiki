@@ -13,7 +13,7 @@ This module give you the possibility to get the assembly of the forward and reve
 ### Options
 
 * Algorithms:
-  * 
+  * Test
 * Quality threshold: Minimum alignment score to keep the joined read in the output. Correspond to the -t option of pandaseq.
 * Out read length: Minimum and maximum length accepted for the outputted reads.
 * Reads overlap: Minimum and maximum overlap accepted between the forward and reverse reads.
