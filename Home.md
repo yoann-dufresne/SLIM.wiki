@@ -3,7 +3,7 @@
 In these pages you will find details on each module.
 
 ## List of the modules:
-* Double Tag Demultiplexing (DTD)
+* [Double Tag Demultiplexing (DTD)](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Double-Tag-Demultiplexing-(DTD))
 * [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
 * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
 * Clustering Vsearch
