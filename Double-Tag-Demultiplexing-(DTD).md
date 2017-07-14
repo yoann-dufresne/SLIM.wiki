@@ -9,7 +9,7 @@ The software detect tagged paired end reads to retrieve the origin sample.
 
 * Tags by libraries/sample: The CSV file containing all the metadata information for the demultiplexing.
 The csv format used is described on the software webpage [here](https://github.com/yoann-dufresne/DoubleTagDemultiplexer).
-When the csv file is loaded, pairs or R1/R2 inputs for each libraries are automatically added in the "Inputs R1/R2 by library" box.
+When the csv file is loaded, pairs or R1/R2 inputs for each libraries are automatically added in the "Inputs R1/R2 by library" part.
 * Inputs R1/R2 by library: R1/R2 FASTQ files for each library.
 * Primers: The FASTA file within the tags are listed.
 
