@@ -1,30 +1,23 @@
 # The DTD Module
 
-This module give you the possibility to get the assembly of the forward and reverse reads.
+Module that demultiplex libraries and samples in libraries.
+The software detect tagged paired end reads to retrieve the origin sample.
 
 ## Module interactions
 
 ### Main inputs
 
-* Forward reads: The FASTQ file containing the forward reads. This file will be passed to pandaseq using the -f option.
-* Reverse reads: Same as Forwards reads replacing -f by -r.
-* Output file: The FASTA file within the assembled reads will be outputted.
+* Tags by libraries/sample: The CSV file containing all the metadata information for the demultiplexing.
+The csv format used is described on the software webpage [here](https://github.com/yoann-dufresne/DoubleTagDemultiplexer).
+When the csv file is loaded, pairs or R1/R2 inputs for each libraries are automatically added in the "Inputs R1/R2 by library" box.
+* Inputs R1/R2 by library: R1/R2 FASTQ files for each library.
+* Primers: The FASTA file within the tags are listed.
 
 ### Options
 
-* Algorithm: The algorithm used to merge the forward and reverse reads.
-  * Simple bayesian: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-13-31
-  * FastqJoin: https://benthamopen.com/ABSTRACT/TOBIOIJ-7-1
-  * FLASH: https://academic.oup.com/bioinformatics/article/27/21/2957/217265/FLASH-fast-length-adjustment-of-short-reads-to
-  * PEAR: https://academic.oup.com/bioinformatics/article/30/5/614/247231/PEAR-a-fast-and-accurate-Illumina-Paired-End-reAd
-  * RDP: https://academic.oup.com/nar/article/42/D1/D633/1063201/Ribosomal-Database-Project-data-and-tools-for-high
-  * Stitch software: https://github.com/audy/stitch
-  * Uparse/Usearch: https://www.nature.com/nmeth/journal/v10/n10/full/nmeth.2604.html
-* Quality threshold: Minimum alignment score to keep the joined read in the output. Correspond to the -t option of pandaseq.
-* Out read length: Minimum and maximum length accepted for the outputted reads.
-* Reads overlap: Minimum and maximum overlap accepted between the forward and reverse reads.
+* Unassigned reads: Generate two files unasigned_R1.fastq and unasigned_R2.fastq if the box is checked.
+These files are filled with paired-end reads that did not correspond to any sample.
 
 ## References
 
-* Pandaseq github: https://github.com/neufeld/pandaseq
-* Pandaseq publication: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-13-31
+* DTD github: https://github.com/yoann-dufresne/DoubleTagDemultiplexer
