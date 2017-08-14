@@ -49,15 +49,19 @@ For the non-versioned softwares, we don't have any other choice than manually do
 The software is now deployed on your computer but you have to explain how to deploy it when the docker is started.
 So, let's open the Dockerfile.
 This file can be decomposed in 4 distinct parts.  
+
 First, you will find the basic setup and requirements for the system.
 The construction will start with the creation of a 'nodejs' docker, the creation of the /app working directory of our application and the installation of standard unix packages.
 You may be interested in the installation of unix package if your software have some requirements.  
+
 Second, there is the part including all the time consuming installations like miniconda of QIIME.
 These installations are made at the beginning of the script because they will not be changed very often.  
+
 Third, this is the most important part for you.
 This is the part where the dependencies are copied in the /app/lib directory and compiled if needed.
 For now we did not needed to globaly deploy a software.
 All of the binaries are in the lib directory and we specify the path for each execution.  
+
 Finally, the last part is about the web server deployment and must not be touched when you are adding a new tool.
 
 
