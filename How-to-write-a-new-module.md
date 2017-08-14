@@ -177,19 +177,41 @@ Finally, if everything is correctly loaded and the start button is pushed, the j
 All the modules in the client file must be inheritance of the Module class www/js/module.js.
 The most important functions in modules are the constructor, the onLoad function, the getConfiguration function and the toDOMelement function.
 
+For an easy example: [dereplication module](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/www/modules/fasta-dereplication.js)  
+For a more complex one: [pandaseq module](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/www/modules/pandaseq.js)
+
 ### Module constructor
 The module constructor must be called during the very beginning of your module constructor:
 ```javascript
-super ("fasta-dereplication", "https://web/url/to/my/doc.html);
+super ("fasta-dereplication", "https://web/url/to/my/doc.html");
 ```
 You have to pass the name of the module as first argument and the web url of your module doc if there is one.
 This doc must contain information about your graphical interface and not about your software!
 Put your software doc into a reference part of the GUI doc.
 
-Attention: the module name passed as first argument will be used by the Module parent class to load your htlm file.
+Attention: the module name passed as first argument will be used by the Module parent class to load your html file.
 So, be sure that your name <module_name> correspond to the <module_name>.html.
 
+### The toDOMelement function
+toDOMelement will create a div element for an instance of your module, add all the generic elements and load specific elements from your html part of the module.
+Normally, you shouldn't have to modify this function.
+
+### The onLoad function
+onLoad is the function that will be called immediately after the HTML part loading.
+Depending on the annotation in the HTML (see mymodule.html for more details), the basic onLoad function will recognize your inputs, outputs and param, reload their previous value and setup triggers on value changes.
+If you want to add comportment on unrecognized html pieces, don't forget to call super.onLoad() (see the module [pandaseq](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/www/modules/pandaseq.js)).
+
+### the getConfiguration function
+getConfiguration will transform the values in the HTML to the configuration object that will be send to the server.
+The format of this object is described in the server side module programming part.
+
+Most of the time, you will not have to touch this function if you add tags in your html.
+See the next part to understand the tags.
+
+
 ## mymodule.html
+* Tags
+* Options
 
 
 
