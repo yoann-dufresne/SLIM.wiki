@@ -74,6 +74,12 @@ This is the part where the dependencies are copied in the /app/lib directory and
 For now we did not needed to globaly deploy a software.
 All of the binaries are in the lib directory and we specify the path for each execution.  
 
+For the vsearch tool we added a line to copy the lib and a line to compile it.
+```
+COPY lib/vsearch /app/lib/vsearch
+RUN cd /app/lib/vsearch && ./autogen.sh && ./configure && make && cd /app
+```
+
 Finally, the last part is about the web server deployment and must not be touched when you are adding a new tool.
 
 
