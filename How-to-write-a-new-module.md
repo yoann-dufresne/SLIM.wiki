@@ -36,7 +36,29 @@ Here is the complete list of the specifications for the dereplication tool and t
 * Dereplacate all the sequences even when the sequence size is smaller than 32: --minseqlength 1
 * Add an optional filtering threshold quantity: --minuniquesize <threshold>
 
-When all the the options are defined, we can go to the next step and start programming the server side module.
+When all the the options are defined, we can go to the next steps and start the server side part of the module.
+
+# Install your software
+## Download the software
+There are two kind of softwares, those which using a versioning tool and the others.
+For the first ones, we can easily add a line in the software update script to get the latest version.
+Follow what have be done in the update_dependencies.sh script for other softs to add your own.
+For the non-versioned softwares, we don't have any other choice than manually download a version and push it in our own repository (in the lib directory) to deploy it.
+
+## Deploy the software in the docker container
+The software is now deployed on your computer but you have to explain how to deploy it when the docker is started.
+So, let's open the Dockerfile.
+This file can be decomposed in 4 distinct parts.  
+First, you will find the basic setup and requirements for the system.
+The construction will start with the creation of a 'nodejs' docker, the creation of the /app working directory of our application and the installation of standard unix packages.
+You may be interested in the installation of unix package if your software have some requirements.  
+Second, there is the part including all the time consuming installations like miniconda of QIIME.
+These installations are made at the beginning of the script because they will not be changed very often.  
+Third, this is the most important part for you.
+This is the part where the dependencies are copied in the /app/lib directory and compiled if needed.
+For now we did not needed to globaly deploy a software.
+All of the binaries are in the lib directory and we specify the path for each execution.  
+Finally, the last part is about the web server deployment and must not be touched when you are adding a new tool.
 
 
 
