@@ -123,17 +123,17 @@ config.log is the name of the log file where you have to write all your software
 config.params is the most important value. This is an object containing all the inputs, outputs and other parameters for your software.  
 Here is the object config for an example of dereplication:
 ```json
-config : {
-  log: "execution.log",
-  params: {
-    inputs: {
-      fasta: "test.fasta"
+"config" : {
+  "log": "execution.log",
+  "params": {
+    "inputs": {
+      "fasta": "test.fasta"
     },
-    outputs: {
-      derep: "test_derep.fasta"
+    "outputs": {
+      "derep": "test_derep.fasta"
     },
-    params: {
-      threshold: 3
+    "params": {
+      "threshold": 3
     },
   }
 }
