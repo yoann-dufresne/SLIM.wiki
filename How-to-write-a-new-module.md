@@ -80,10 +80,31 @@ COPY lib/vsearch /app/lib/vsearch
 RUN cd /app/lib/vsearch && ./autogen.sh && ./configure && make && cd /app
 ```
 
-Finally, the last part is about the web server deployment and must not be touched when you are adding a new tool.
+Finally, the forth part is about the web server deployment and must not be touched when you are adding a new tool.
 
+We are now ready to start programming the pipeline module.
 
-
+# Server side module programming
+The pipeline have an automatic module detection.
+To add a new module you only need to create a file corresponding to your module in the directory server/modules.
+A module can be see as a collection of 4 public attributes: name, multicore, category and run.
+The name and category are respectively the module name that will be used in the pipeline and the kind of software that it is.
+For example, the dereplication module is called fasta-dereplication and is include in the FASTA/FASTQ software group:
+```javascript
+exports.name = 'fasta-dereplication';
+exports.category = 'FASTA/FASTQ';
+```
+The multicore attribute is to tell the pipeline if the software is already threaded or if the scheduler must parallelized multiple execution.
+For the dereplication, we have no software parallellization:
+```javascript
+exports.multicore = false;
+```
+Finally, the run parameter correspond to the function that will be executed when the module is triggered:
+```javascript
+exports.run = (os, config, callback) => {
+  // Content
+};
+```
 
 
 
