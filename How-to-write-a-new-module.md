@@ -153,7 +153,43 @@ For example, to call the "ls -l /app" you will have to write the following code 
 const spawn = require('child_process').spawn;
 spawn('ls', ['-l', '/app']);
 ```
+Attention, to execute locally installed softwares you will have to specify the exact path to it.
+For example, to execute the vsearch dereplication the spawn command will be:
+```javascript
+spawn('/app/lib/vsearch/bin/vsearch', ['--derep_fulllength', ...]);
+```
 
+For more details on the command line construction and how to write the log file, please refer to the [complete implementation of the dereplication](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/server/modules/dereplication.js).
+
+Now let's go to the client side implementation of the module
+
+# The client side module
+Creating a graphical interface for your module is the final step!
+This graphical interface is a simplified HTML/javascript program.
+Your module html and js files must be created in the www/modules directory.
+
+The global principle is very simple.
+When a module is detected on the server, the client try to load the js file www/modules/<module_name>.js.
+This js module will try to create an HTML div module loading the file www/modules/<module_name>.html.
+Finally, if everything is correctly loaded and the start button is pushed, the javascript module is called to get the param object described in the server side part.
+
+## mymodule.js
+All the modules in the client file must be inheritance of the Module class www/js/module.js.
+The most important functions in modules are the constructor, the onLoad function, the getConfiguration function and the toDOMelement function.
+
+### Module constructor
+The module constructor must be called during the very beginning of your module constructor:
+```javascript
+super ("fasta-dereplication", "https://web/url/to/my/doc.html);
+```
+You have to pass the name of the module as first argument and the web url of your module doc if there is one.
+This doc must contain information about your graphical interface and not about your software!
+Put your software doc into a reference part of the GUI doc.
+
+Attention: the module name passed as first argument will be used by the Module parent class to load your htlm file.
+So, be sure that your name <module_name> correspond to the <module_name>.html.
+
+## mymodule.html
 
 
 
