@@ -45,6 +45,18 @@ For the first ones, we can easily add a line in the software update script to ge
 Follow what have be done in the update_dependencies.sh script for other softs to add your own.
 For the non-versioned softwares, we don't have any other choice than manually download a version and push it in our own repository (in the lib directory) to deploy it.
 
+For example, for the vsearch update we added the following lines:
+```bash
+# Vsearch
+if [ ! -d "vsearch" ]; then
+	git clone https://github.com/torognes/vsearch.git vsearch/
+else
+	cd vsearch
+	git pull
+	cd ..
+fi
+```
+
 ## Deploy the software in the docker container
 The software is now deployed on your computer but you have to explain how to deploy it when the docker is started.
 So, let's open the Dockerfile.
