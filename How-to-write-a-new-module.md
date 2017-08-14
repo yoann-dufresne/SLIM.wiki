@@ -138,6 +138,21 @@ Here is the object config for an example of dereplication:
   }
 }
 ```
+It's a very simple example with only one input, one output and one option.
+We can, of course, have multiple entries for each category.
+
+The last argument is the callback function.
+When your program is over, you must call it using the os object as first parameter and a message for the second argument only if the execution went wrong. If the software ends normally use the null object as second parameter.
+
+### The software execution
+Now it's time to use the command line created in the first part of this tutorial.
+To execute a command line we will use the spawn function from the 'child_process' library of nodejs.
+The spawn command take 2 arguments: the path to the program and the list of options.
+For example, to call the "ls -l /app" you will have to write the following code lines:
+```javascript
+const spawn = require('child_process').spawn;
+spawn('ls', ['-l', '/app']);
+```
 
 
 
