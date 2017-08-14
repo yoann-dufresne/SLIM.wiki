@@ -22,6 +22,25 @@ vsearch --derep-fulllength <input_fasta> --output <output_fasta>
 ```
 An output file different from the input file is a good practice to avoid unexpected behavior of your software and to allow the usage of the input file unmodified for other softwares.
 
+### Define your specifications
+The previous command line works fine but is not enough for our purpose.
+For example, sometime we will have partially dereplicated input fasta.
+So, the module must understand inputs with size annotations in the header.
+This can be handled by the option --sizein of the command line.  
+  
+So, this example show that you need to specify exactly what you want before implementing the module.
+Here is the complete list of the specifications for the dereplication tool and the command line correspondances:
+* Read the input fasta understanding previous size annotations: --sizein option of vsearch
+* Output the amount of each read in the header: --sizeout
+* Output sequences on a unique line. By default vsearch output sequences in a multi-line format: --fasta_width 0
+* Dereplacate all the sequences even when the sequence size is smaller than 32: --minseqlength 1
+* Add an optional filtering threshold quantity: --minuniquesize <threshold>
+
+When all the the options are defined, we can go to the next step and start programming the server side module.
+
+
+
+
 
 
 
