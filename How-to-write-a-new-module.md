@@ -199,19 +199,60 @@ Normally, you shouldn't have to modify this function.
 ### The onLoad function
 onLoad is the function that will be called immediately after the HTML part loading.
 Depending on the annotation in the HTML (see mymodule.html for more details), the basic onLoad function will recognize your inputs, outputs and param, reload their previous value and setup triggers on value changes.
-If you want to add comportment on unrecognized html pieces, don't forget to call super.onLoad() (see the module [pandaseq](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/www/modules/pandaseq.js)).
+If you want to add comportment on unrecognized html pieces, don't forget to call "super.onLoad()" (for an example, see the module [pandaseq](https://github.com/yoann-dufresne/amplicon_pipeline/blob/master/www/modules/pandaseq.js)).
 
 ### the getConfiguration function
 getConfiguration will transform the values in the HTML to the configuration object that will be send to the server.
 The format of this object is described in the server side module programming part.
 
-Most of the time, you will not have to touch this function if you add tags in your html.
+Most of the time, you will not have to modify this function if you add the right tags in your html.
 See the next part to understand the tags.
 
 
 ## mymodule.html
-* Tags
-* Options
+In this file you will have to create the specific html for your module.
+This html must contains elements to fill inputs, outputs and parameter values.
+Here is the example for the dereplication tool (one input and one output area):
+```html
+<p>Fasta file</p>
+<input type="text" name="fasta" class="input_file fasta" />
+
+<p>Dereplicated fasta file</p>
+<span class="output_zone">
+	<input type="text" name="derep" value='derep.fasta' />
+	<a href="" download><img src="/imgs/download.png" class="download"/></a>
+</span>
+```
+All those values must be added to the configuration object in the js file when the getConfiguration method is called.
+To facilitate this process we created a list of tags that you can add in the class names of the html elements.
+
+### Automatisation tags
+The tags can be used to automate the getConfiguration function, to automatize the creation of download links and to automatize the update of auto-completions.
+
+* Filetype: if you add a filetype as "fasta" in the class names of an input, the element will automatically be updated when a new file is added or an old file is removed.
+On `<input type="text">` the file autocompletion will be updated.
+On `<div class="input_list">` the file list with checkboxes will be updated.
+* Automatic configuration: We created 4 tags that you can add to class list of some elements to automatically retrieve their values.
+In addition to these tags your must specify a name for the element.
+The name will be used in the configuration object as key.
+Here is the list of tags used for configuration:
+  * input_file: Applied to an `<input name="a">`, this class name will automatically add the field value in the configuration object as `config.inputs.a = <value>`
+  * input_list: Applied to a `<div>`, this class will transform all the checked checkboxes in the div into inputs in the config object.
+  * output_zone: Must be applied to span with class output_zone and containing an imput `<span class="output_zone"><input name="a"></span>`.
+The result in the configuration object will be `config.outputs.a = <value>`
+  * param_value: Applied to an `<input name="a">`, this class name will automatically add the field value in the configuration object as `config.params.a = <value>`
+* Update download link: In output_zone spans you can add download links.
+Those links will automatically updated with a reference to the file value in the input HTML element of the zone.
+Here an example of download link added:
+```html
+<span class="output_zone">
+	<input type="text" name="a">
+	<a href="" download><img src="/imgs/download.png" class="download"/></a>
+</span>
+
+```
+
+### Hidden options
 
 
 
