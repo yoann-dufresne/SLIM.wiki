@@ -4,11 +4,11 @@ The process of module creation is divided in four steps:
 1. Perfectly understand your software command line and be sure what you want to do with it
 2. Write installation instructions in the deployment scripts
 3. Integrate the software in the modules present on the server and expose its interface
-4. Create the wed interface that users will use
+4. Create the web interface that users will use
 
 # The software command line
 This pipeline is not a dark magic software.
-The only thing done is to create a command line on a user command, execute it and send back an answer when the software ended (with some minor modifications to the output if needed).  
+The only thing that it does is to create a command line, execute it and send back an answer when the software ended (with some minor modifications to the output if needed).  
 So, the first thing you need to do is perfectly understand what options you want to pass to your software and what files you need in input.
 To explain all the steps we will take the dereplication module as example.  
   
