@@ -9,7 +9,7 @@ The process of module creation is divided in four steps:
 # The software command line
 This pipeline is not a dark magic software.
 The only thing that it does is to create a command line, execute it and send back an answer when the software ended (with some minor modifications to the output if needed).  
-So, the first thing you need to do is perfectly understand what options you want to pass to your software and what files you need in input.
+So, the first thing you need to do is perfectly understand what options you want to pass to your software and what files you need to input.
 To explain all the steps we will take the dereplication module as example.  
   
 ## The dereplication example
