@@ -251,10 +251,18 @@ Here an example of download link added:
 	<input type="text" name="a">
 	<a href="" download><img src="/imgs/download.png" class="download"/></a>
 </span>
-
 ```
 
 ### Hidden options
+For many softwares all the options are not always needed.
+So we provide a the possibility of using a div element with the class "options" that will be hidden by default.
+A button "More options" is added instead of this div.
+This button show all the hidden options.
+```html
+<div class="options">
+	<p>Similarity: <input type="text" name="similarity" value="0.97"></p>
+</div>
+```
 
 
 
