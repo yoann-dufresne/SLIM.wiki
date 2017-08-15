@@ -134,7 +134,7 @@ Here is the object config for an example of dereplication:
     },
     "params": {
       "threshold": 3
-    },
+    }
   }
 }
 ```
