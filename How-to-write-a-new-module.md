@@ -36,7 +36,7 @@ Here is the complete list of the specifications for the dereplication tool and t
 * Dereplacate all the sequences even when the sequence size is smaller than 32: --minseqlength 1
 * Add an optional filtering threshold quantity: --minuniquesize <threshold>
 
-When all the the options are defined, we can go to the next steps and start the server side part of the module.
+When all the the options are defined for your software, you can go to the next steps and start the server side module part.
 
 # Install your software
 ## Download the software
