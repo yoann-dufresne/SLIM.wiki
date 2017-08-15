@@ -67,7 +67,7 @@ The construction will start with the creation of a 'nodejs' docker, the creation
 You may be interested in the installation of unix package if your software have some requirements.  
 
 Second, there is the part including all the time consuming installations like miniconda of QIIME.
-These installations are made at the beginning of the script because they will not be changed very often.  
+These installations are made at the beginning of the script because they will not be changed very often and docker can use the cache to bypass their installations.  
 
 Third, this is the most important part for you.
 This is the part where the dependencies are copied in the /app/lib directory and compiled if needed.
