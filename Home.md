@@ -6,8 +6,21 @@ In these pages you will find details on each module.
 * [How to write a module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module)
 
 ## List of the modules:
-* [Double Tag Demultiplexing (DTD)](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Double-Tag-Demultiplexing-(DTD))
-* [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
-* [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
-* Clustering Vsearch
-* Toolbox
+* Demultiplexers
+  * [Double Tag Demultiplexing (DTD)](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Double-Tag-Demultiplexing-(DTD))
+* Paired-end joiners
+  * [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
+  * Casper
+  * Mergepair vsearch
+* Chimeras
+  * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
+* Clustering
+  * Clustering vsearch
+  * SWARM v2
+* Assignment
+  * vsearch global
+* FASTA/FASTQ manipulations
+  * Dereplication
+  * Basic FASTA filtering
+  * FASTA merging
+  * FASTQ to FASTA
