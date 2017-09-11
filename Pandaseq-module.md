@@ -20,7 +20,7 @@ This module give you the possibility to get the assembly of the forward and reve
   * RDP: https://academic.oup.com/nar/article/42/D1/D633/1063201/Ribosomal-Database-Project-data-and-tools-for-high
   * Stitch software: https://github.com/audy/stitch
   * Uparse/Usearch: https://www.nature.com/nmeth/journal/v10/n10/full/nmeth.2604.html
-* Quality threshold: Minimum alignment score to keep the joined read in the output. Correspond to the -t option of pandaseq.
+* Quality threshold: Minimum alignment score to keep the joined read in the output. Correspond to the -t option of pandaseq. This value is a probability (ie values are includes in \[0, 1\]). To see the full description of this score please refer to the [Pandaseq article](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-13-31)
 * Out read length: Minimum and maximum length accepted for the outputted reads.
 * Reads overlap: Minimum and maximum overlap accepted between the forward and reverse reads.
 
