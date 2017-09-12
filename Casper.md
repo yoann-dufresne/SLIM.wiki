@@ -8,7 +8,7 @@ This module give you the possibility to get the assembly of the forward and reve
 
 * Forward reads: The FASTQ file containing the forward reads.
 * Reverse reads: The FASTQ file containing the reverse reads.
-* Output file: The FASTA file within the assembled reads will be outputted.
+* Output file: The FASTQ file within the assembled reads will be outputted.
 
 ### Options
 
