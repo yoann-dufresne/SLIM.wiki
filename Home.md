@@ -11,7 +11,7 @@ In these pages you will find details on each module.
 * Paired-end joiners
   * [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
   * [Casper](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Casper)
-  * Mergepair vsearch
+  * [Mergepair vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Mergepair-vsearch)
 * Chimeras
   * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
 * Clustering
