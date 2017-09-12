@@ -12,9 +12,9 @@ This module give you the possibility to get the assembly of the forward and reve
 
 ### Options
 
-* kmer size:
-* Maximal quality difference:
-* Maximal mismatch ratio: The maximal ratio of mismatches. A 0.5 ratio will allow one base over two
+* kmer size: Size of the kmers used to align reads.
+* Maximal quality difference: Threshold based on quality score difference between two nucleotides in a mismatch. Under this threshold, the kmer context aware will chose the nucleotide to keep and over the best quality nucleotide.
+* Maximal mismatch ratio: The maximal ratio of mismatches. A 0.5 ratio will allow one base over two.
 * Minimal read length: The minimal length of an assembled read.
 
 ## References
