@@ -10,7 +10,7 @@ In these pages you will find details on each module.
   * [Double Tag Demultiplexing (DTD)](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Double-Tag-Demultiplexing-(DTD))
 * Paired-end joiners
   * [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
-  * Casper
+  * [Casper](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Casper)
   * Mergepair vsearch
 * Chimeras
   * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
