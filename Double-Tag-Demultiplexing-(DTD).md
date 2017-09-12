@@ -1,5 +1,3 @@
-# The DTD Module
-
 Module that demultiplex libraries and samples in libraries.
 The software detect tagged paired end reads to retrieve the origin sample.
 
