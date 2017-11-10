@@ -16,7 +16,7 @@ In these pages you will find details on each module.
   * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
 * Clustering
   * Clustering vsearch
-  * SWARM v2
+  * [SWARM v2](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Swarm-module)
 * Assignment
   * vsearch global
 * FASTA/FASTQ manipulations
