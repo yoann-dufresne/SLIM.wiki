@@ -19,8 +19,9 @@ In these pages you will find details on each module.
   * [SWARM v2](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Swarm-module)
 * Assignment
   * vsearch global
-* FASTA/FASTQ manipulations
+* Utils
   * Dereplication
   * Basic FASTA filtering
+  * Basic OTU filtering
   * FASTA merging
   * FASTQ to FASTA
