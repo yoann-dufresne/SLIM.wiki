@@ -21,7 +21,7 @@ OTU  sample_1 sample_2 sample_3
 * Representative sequences: A fasta file containing one sequence per OTU. If the headers contain the cluster annotation _;cluster=2;_, the software will take it in account. If the annotation is not present, the fist sequence will be considered as the representative sequence of the OTU 0, the second OTU 1, ...
 This input can remain empty.
 * Filtered representative sequences: The input fasta file without the representative sequences of the OTU filtered in the matrix. The cluster annotation will be outputted.
-* Clusterized reads: A fasta file containing all the reads annotated with their cluster assignment.
+* Clusterized reads: A fasta file containing all the reads annotated with their cluster assignment (_ie_: with the annotation _;cluster=2;_ in the headers). This input can remain empty.
 * Filtered clusterized reads: The same fasta as previously without the reads from the clusters filtered
 
 ## References
