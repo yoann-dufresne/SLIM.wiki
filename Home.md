@@ -20,7 +20,7 @@ In these pages you will find details on each module.
 * Assignment
   * vsearch global
 * Utils
-  * Dereplication
+  * [Dereplication](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-dereplication)
   * Basic FASTA filtering
   * [Basic OTU filtering](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/OTU-filtering)
   * FASTA merging
