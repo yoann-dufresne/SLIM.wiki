@@ -22,6 +22,6 @@ In these pages you will find details on each module.
 * Utils
   * Dereplication
   * Basic FASTA filtering
-  * Basic OTU filtering
+  * [Basic OTU filtering](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/OTU-filtering)
   * FASTA merging
   * FASTQ to FASTA
