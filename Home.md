@@ -19,7 +19,7 @@ In these pages you will find details on each module.
   * [SWARM v2](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Swarm-module)
 * Assignment
   * [fasta - vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-assignment---Vsearch)
-  * OTU table - vsearch
+  * [OTU table - vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/OTU-table-assignment-Vsearch)
 * Utils
   * [Dereplication](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-dereplication)
   * Basic FASTA filtering
