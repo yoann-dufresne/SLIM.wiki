@@ -18,7 +18,8 @@ In these pages you will find details on each module.
   * Clustering vsearch
   * [SWARM v2](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Swarm-module)
 * Assignment
-  * vsearch global
+  * fasta - vsearch global
+  * OTU table - vsearch global
 * Utils
   * [Dereplication](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-dereplication)
   * Basic FASTA filtering
