@@ -1,4 +1,4 @@
-# Welcome to the amplicon_pipeline wiki
+# Welcome to the SLIM wiki
 
 In these pages you will find details on each module.
 
