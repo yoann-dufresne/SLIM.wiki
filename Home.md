@@ -3,7 +3,7 @@
 In these pages you will find tutorials for beginners and programmers and details on each module.
 
 ## Tutorials
-* Start with SLIM
+* Start with SLIM (In progress)
 * [How to write a module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module)
 
 ## List of the modules:
