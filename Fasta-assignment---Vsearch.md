@@ -23,7 +23,7 @@ CTT
 * Input sequences: A FASTA file containing all the sequences that you want to annotate.
 * Assigned sequences: A tsv file containing 4 fields. The fields are the sequence ID, the consensus taxonomy found, the average distance to nearest references and the ID of the references used to create the consensus. Here an example of this tsv file:
 ```
-equence	taxon	mean similarity	reference ids
+sequence	taxon	mean similarity	reference ids
 ISU_0;size=2747607;	Eukaryota;Stramenopiles;Ochrophyta;Bacillariophyta;Bacillariophyta_X;Polar-centric-Mediophyceae;Polar-centric-Mediophyceae_X;Polar-centric-Mediophyceae_X_sp.	1	GU822975.1.1077_U;GU823385.1.1401_U;GU823578.1.1076_U
 ISU_2905;size=288569;	Eukaryota;Archaeplastida;Chlorophyta;Prasinococcales;Prasinococcales_X;Prasinococcales-Clade-A;Prasinococcus;Prasinococcus_capsulatus	0.995	KT860924
 ISU_2908;size=313783;	Eukaryota;Archaeplastida;Chlorophyta;Prasinococcales;Prasinococcales_X;Prasinococcales-Clade-A;Prasinococcus;Prasinococcus_capsulatus	1	AF203400.1.1748_U
