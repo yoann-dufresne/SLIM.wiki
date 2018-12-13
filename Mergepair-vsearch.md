@@ -1,4 +1,5 @@
-This module give you the possibility to get the assembly of the forward and reverse reads.
+This module give you the possibility to get the assembly of the forward and reverse reads.  
+For space efficiency, the reads are dereplicated after the merging process. A size value is added in each read header to keep the abundance.
 
 ## Module interactions
 
